@@ -16,7 +16,7 @@ export const metadata = {
 
   openGraph: {
     title: "Aryan Bandi",
-    description: "Join us for a beautiful celebration of tradition and blessings. 29 November 2026",
+    description: "Join us for a beautiful celebration of tradition and blessings. 29 January 2027",
     url: "https://aryan-demo-gilt.vercel.app/",
     siteName: "InviteArc",
     images: [
@@ -33,7 +33,7 @@ export const metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Aryan Bandi",
-    description: "Join us for a beautiful celebration of tradition and blessings. 29 November 2026",
+    description: "Join us for a beautiful celebration of tradition and blessings. 29 January 2027",
     images: ["/og.jpg"],
   },
 

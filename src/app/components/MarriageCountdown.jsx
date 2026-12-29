@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 
 export default function MarriageCountdown() {
-  const TARGET_DATE = new Date("2026-11-29").getTime();
+  const TARGET_DATE = new Date("2027-01-29").getTime();
   const [timeLeft, setTimeLeft] = useState({
     days: 14,
     hours: 12,
