@@ -162,7 +162,7 @@ export default function Home() {
         </h2>
 
         <h2 className="eb-garamond mt-2 text-[13px] md:text-xl lg:text-[20px] text-[#AF630E] text-center">
-          29th November 2026,
+          29th January 2027,
           <br />
           Sunday, 07:00 PM onwards.
         </h2>
